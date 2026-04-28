@@ -9,11 +9,11 @@ st.subheader("¿Cómo te sientes en este momento?")
 
 # Diccionario de mensajes según el ánimo
 respuestas = {
-    "Feliz": "¡Me encanta saber eso! Tu sonrisa es mi parte favorita del día. 🥰",
-    "Cansada": "Has trabajado duro. Te mereces un descanso gigante. ¿Qué tal un masajito cuando nos veamos? 💆‍♀️",
-    "Triste": "Lo siento mucho, amor. Recuerda que estoy aquí para escucharte siempre. Te envío un abrazo virtual apretado. 🫂",
-    "Estresada": "Respira profundo. Eres capaz de todo, pero no tienes que hacerlo todo hoy. Vamos paso a paso. ✨",
-    "Te extraño": "¡Yo también te extraño muchísimo! Ya falta menos para vernos. Cuento los minutos. ⏳❤️"
+    "Feliz": "Me encanta saber eso amorchito, tu hermosa sonrisa es mi parte favorita de todo el dia",
+    "Cansada": "Has trabajado muchisimo, te mereces un descanso gigante y flojear lo que qieras. ¿Qué tal un masajito cuando nos veamos?",
+    "Triste": "Lo siento mucho amorchito. Pero recuerda que estoy aquí para escucharte siempre y jamas dejarte solita, te envío un abrazo virtual apretado y rico",
+    "Estresada": "Respira profundo, inhala y exalha. Tu rres capaz de todo, pero no tienes que hacerlo de un viaje princesa, vaya pasito a pasito. ✨",
+    "Te extraño": "Yo también te extraño muchísimo, pero ya falta menos para vernos, estoy contando los minutos y segundos ⏳❤️"
 }
 
 # Interfaz de usuario
@@ -34,10 +34,10 @@ st.divider()
 st.write("### 🎁 Regalo del día")
 if st.button("Generar Cupón"):
     cupones = [
-        "Válido por: Una cena elegida por ti 🍕",
-        "Válido por: Una tarde de pelis sin interrupciones 🎬",
-        "Válido por: Un helado en nuestra plaza favorita 🍦",
-        "Válido por: Un beso gigante al vernos 💋"
+        "Válido por: Un beso en donde quieras",
+        "Válido por: Una noche de pelis sin preocupaciones",
+        "Válido por: Comprarte el helado que quieras 🍦",
+        "Válido por: Un abrazo gigante al vernos 💋"
     ]
     import random
     st.success(random.choice(cupones))
